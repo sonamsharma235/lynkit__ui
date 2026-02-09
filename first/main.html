@@ -3,30 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lynkit - Landing Page Header</title>
+    <title>Lynkit - Better Visibility, Better Control</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
-    
 </head>
 <body>
-    <!-- Main Header -->
+    <!-- Video Background -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline id="bgVideo">
+            <source src="https://lynkit.in/static/media/Hardware.882306635f1433f8d862.mp4" type="video/mp4">
+            <!-- Fallback image if video fails to load -->
+            <div class="video-fallback"></div>
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <!-- Header -->
     <header>
-        <div class="container main-header">
+        <div class="container">
             <div class="logo">
-                <div class="logo-icon">
-                    <i class="fas fa-link"></i>
+                <div class="logo-img">
+                    <img src="pics/Screenshot 2026-02-09 151112.png" alt="Lynkit Logo" class="logo-image">
                 </div>
-                <div class="logo-text">Lyn<span>kit</span></div>
             </div>
             
-            <nav>
+            <nav class="main-nav">
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Products</a></li>
-                    <li><a href="#">Solutions</a></li>
-                    <li><a href="#">Industries</a></li>
-                    <li><a href="#">Resources</a></li>
-                    <li><a href="#">Company</a></li>
+                    <li><a href="#" class="active">HOME</a></li>
+                    <li><a href="#">PRODUCTS</a></li>
+                    <li><a href="#">FOR ENTERPRISE</a></li>
+                    <li><a href="#">COMPANY</a></li>
+                    <li class="dropdown">
+                        <a href="#">KNOWLEDGE BANK <i class="fas fa-chevron-down"></i></a>
+                        <div class="dropdown-menu">
+                            <a href="#">API</a>
+                            <a href="#">PATENTS</a>
+                        </div>
+                    </li>
+                    <li><a href="#">CONTACT US</a></li>
                 </ul>
             </nav>
             
@@ -34,52 +48,266 @@
                 <button class="btn btn-outline">Login</button>
                 <button class="btn btn-primary">Get Started</button>
             </div>
+            
+            <div class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
         </div>
     </header>
-    
-    <!-- Landing Page Header -->
-    <section class="landing-header">
-        <div class="container landing-content">
-            <div class="tagline">Connected Supply Chain Ecosystem</div>
-            <h1>Your Complete <span>Linked Supply Chain</span> Solution</h1>
-            <p class="subtitle">Lynkit brings together multiple products to create a truly connected ecosystem that transforms how you manage, track, and optimize your supply chain operations.</p>
-            
-            <div class="animation-container">
-                <div class="ecosystem-animation" id="ecosystemAnimation">
-                    <!-- Animation will be created by JavaScript -->
+
+    <!-- Patent Banner -->
+    <div class="patent-banner">
+        <div class="container">
+            <i class="fas fa-award"></i>
+            <span>"Lynkit Secures Second Patent for Route and Load Optimisation Solution!"</span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Carousel -->
+        <section class="hero-carousel">
+            <div class="carousel-container">
+                <!-- Slide 1 -->
+                <div class="carousel-slide active">
+                    <div class="slide-content">
+                        <h1 class="slide-title">
+                            <span class="title-line">Better Visibility,</span>
+                            <span class="title-line">Better Control.</span>
+                        </h1>
+                        <p class="slide-description">
+                            We help you track, trace and analyze the movement of vehicles, goods and people
+                        </p>
+                        <div class="slide-actions">
+                            <button class="btn btn-primary btn-large">
+                                Explore Solutions <i class="fas fa-arrow-right"></i>
+                            </button>
+                            <button class="btn btn-outline btn-large">
+                                <i class="fas fa-play-circle"></i> Watch Demo
+                            </button>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <div class="tech-icons">
+                            <div class="tech-icon">
+                                <i class="fas fa-satellite-dish"></i>
+                                <span>Real-time Tracking</span>
+                            </div>
+                            <div class="tech-icon">
+                                <i class="fas fa-chart-line"></i>
+                                <span>Analytics</span>
+                            </div>
+                            <div class="tech-icon">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <span>Route Optimization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <h1 class="slide-title">
+                            <span class="title-line">Deliveries Made</span>
+                            <span class="title-line">Simple.</span>
+                        </h1>
+                        <p class="slide-description">
+                            We help e-commerce businesses ship globally to over 175 countries
+                        </p>
+                        <div class="slide-actions">
+                            <button class="btn btn-primary btn-large">
+                                Start Shipping <i class="fas fa-shipping-fast"></i>
+                            </button>
+                            <button class="btn btn-outline btn-large">
+                                View Coverage Map
+                            </button>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <div class="globe-animation">
+                            <div class="globe">
+                                <i class="fas fa-globe-americas"></i>
+                            </div>
+                            <div class="countries">175+ Countries</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <div class="slide-content">
+                        <h1 class="slide-title">
+                            <span class="title-line">Orchestrating</span>
+                            <span class="title-line">Efficiency.</span>
+                        </h1>
+                        <p class="slide-description">
+                            Digitally transforming the supply chain with IoT, Blockchain, AI, ML and AR
+                        </p>
+                        <div class="slide-actions">
+                            <button class="btn btn-primary btn-large">
+                                Digital Transformation <i class="fas fa-cogs"></i>
+                            </button>
+                            <button class="btn btn-outline btn-large">
+                                Technology Stack
+                            </button>
+                        </div>
+                    </div>
+                    <div class="slide-image">
+                        <div class="tech-stack">
+                            <div class="tech-item">IoT</div>
+                            <div class="tech-item">Blockchain</div>
+                            <div class="tech-item">AI</div>
+                            <div class="tech-item">ML</div>
+                            <div class="tech-item">AR</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Carousel Navigation -->
+                <div class="carousel-nav">
+                    <button class="carousel-prev">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    
+                    <div class="carousel-dots">
+                        <span class="dot active" data-slide="0"></span>
+                        <span class="dot" data-slide="1"></span>
+                        <span class="dot" data-slide="2"></span>
+                    </div>
+                    
+                    <button class="carousel-next">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats-section">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <div class="stat-number">500+</div>
+                        <div class="stat-label">Enterprise Clients</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">175+</div>
+                        <div class="stat-label">Countries Served</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">2M+</div>
+                        <div class="stat-label">Daily Shipments</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98.7%</div>
+                        <div class="stat-label">Accuracy Rate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <h2 class="section-title">Why Choose Lynkit?</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3 class="feature-title">Complete Visibility</h3>
+                        <p class="feature-description">
+                            Real-time tracking across your entire supply chain with predictive analytics and automated alerts.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3 class="feature-title">AI-Powered Optimization</h3>
+                        <p class="feature-description">
+                            Intelligent route planning, load optimization, and predictive maintenance using advanced AI algorithms.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <h3 class="feature-title">Patented Technology</h3>
+                        <p class="feature-description">
+                            Industry-leading patented solutions for route and load optimization with proven results.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- In the footer section (around line 242) -->
+<div class="footer-logo">
+    <div class="logo">
+        <div class="logo-img">
+            <!-- Change this line too -->
+            <img src="pics/Screenshot 2026-02-09 151112.png" alt="Lynkit Logo" class="logo-image">
+        </div>
+    </div>
+    <p class="footer-tagline">Creating connected supply chain ecosystems through innovative technology solutions.</p>
+</div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Products</h4>
+                        <a href="#">Lynktrac</a>
+                        <a href="#">Lynkflow</a>
+                        <a href="#">Lynkware</a>
+                        <a href="#">Lynkview</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Company</h4>
+                        <a href="#">About Us</a>
+                        <a href="#">Careers</a>
+                        <a href="#">Press</a>
+                        <a href="#">Patents</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Resources</h4>
+                        <a href="#">API Documentation</a>
+                        <a href="#">Knowledge Bank</a>
+                        <a href="#">Case Studies</a>
+                        <a href="#">Blog</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Contact</h4>
+                        <a href="#">Get in Touch</a>
+                        <a href="#">Support</a>
+                        <a href="#">Sales</a>
+                        <a href="#">Partnerships</a>
+                    </div>
                 </div>
             </div>
             
-            <div class="cta-section">
-                <button class="btn btn-primary cta-btn">
-                    Explore Our Solutions <i class="fas fa-arrow-right"></i>
-                </button>
-                <button class="btn btn-outline secondary-btn">
-                    <i class="fas fa-play-circle"></i> Watch Demo
-                </button>
-            </div>
-            
-            <div class="stats-container">
-                <div class="stat-item">
-                    <div class="stat-number" id="stat1">0</div>
-                    <div class="stat-label">Products Integrated</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" id="stat2">0</div>
-                    <div class="stat-label">Supply Chain Partners</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" id="stat3">0</div>
-                    <div class="stat-label">Countries Served</div>
-                </div>
-                <div class="stat-item">
-                    <div class="stat-number" id="stat4">0</div>
-                    <div class="stat-label">Satisfied Clients</div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Lynkit. All rights reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
                 </div>
             </div>
         </div>
-    </section>
+    </footer>
 
-    <script src="sty.js"></script>
+    <script src="script.js"></script>
 </body>
 </html>
